@@ -14,6 +14,15 @@
   "OTW_TIPOS": "Remote",
   "OTW_VISIBILIDADE": "Recruiters only",
   "RECRUTADORES_BUSCA_URL": "https://www.linkedin.com/search/results/people/?keywords=recruiter%20data%20engineer",
-  "CONVITES_POR_DIA": "15",
-  "CONVITES_POR_SEMANA": "100"
+  "CONVITES_POR_DIA": "8",
+  "CONVITES_POR_SEMANA": "50",
+  "CURRICULO_PDF": "C:\\caminho\\para\\curriculo.pdf",
+  "VAGAS_CARGOS": "Senior Data Engineer; Principal Data Engineer (also Staff/Lead); Platform Engineer (also Data/Cloud Platform); Agentic AI Engineer (also LLM/Applied AI with agents)",
+  "VAGAS_KEYWORDS": "Senior%20Data%20Engineer, Principal%20Data%20Engineer, Platform%20Engineer, Agentic%20AI%20Engineer",
+  "VAGAS_GEO_ID": "106057199",
+  "SALARIO_MIN_USD_MES": "8000",
+  "CANDIDATURAS_POR_DIA": "15",
+  "EMPRESAS_EVITAR": "my current employer, former employers I do not want to return to, and companies in: the industry of my current employer",
+  "EMPREGADOR_ATUAL": "Empresa Atual",
+  "TELEGRAM_SCRIPT": "C:\\caminho\\para\tg_hitl.py"
 }
