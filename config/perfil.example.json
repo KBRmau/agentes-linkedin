@@ -1,0 +1,19 @@
+{
+  "NOME": "Maria Silva",
+  "CARGO": "Senior Data Engineer",
+  "STACK": "GCP, Azure, Airflow, BigQuery, dbt, Terraform",
+  "TEMAS_POSTS": "GCP (BigQuery, Dataflow, Cloud Composer, Vertex AI, Cloud Run), Azure (Fabric, Data Factory, Databricks), Airflow, dbt, Terraform, data CI/CD, AI agents",
+  "SETORES_EVITAR": "the industry of my current employer (e.g. TV and media)",
+  "IDIOMA_CHAT": "português (Brasil)",
+  "FUSO": "America/Sao_Paulo",
+  "PERFIL_URL": "https://www.linkedin.com/in/seu-usuario/",
+  "POSTPILOT_DIR": "C:\\caminho\\para\\post-pilot",
+  "SHARED_DIR": "C:\\Users\\VOCE\\OpenBot\\Shared",
+  "OTW_CARGOS": "Senior Data Engineer or Data Engineer or Cloud Architect",
+  "OTW_LOCAIS": "Canada, United States, United Kingdom",
+  "OTW_TIPOS": "Remote",
+  "OTW_VISIBILIDADE": "Recruiters only",
+  "RECRUTADORES_BUSCA_URL": "https://www.linkedin.com/search/results/people/?keywords=recruiter%20data%20engineer",
+  "CONVITES_POR_DIA": "15",
+  "CONVITES_POR_SEMANA": "100"
+}

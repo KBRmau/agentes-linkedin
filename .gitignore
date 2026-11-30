@@ -1,0 +1,11 @@
+# Dados pessoais e estado local
+config/perfil.json
+build/
+*.csv
+*-estado.json
+!shared/linkedin-recrutadores/recrutadores-estado.example.json
+*-historico.json
+post*.txt
+.secrets/
+.env
+__pycache__/
