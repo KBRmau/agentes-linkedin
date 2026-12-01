@@ -13,6 +13,7 @@ Config: env var TG_HITL_PATH = full path to tg_hitl.py.
 Usage:  python li_poll.py   -> prints {"decisions": [...]} as JSON
 Send/close/notify still go through tg_hitl.py (ask --id linkedin:..., close, notify).
 """
+import argparse
 import contextlib
 import importlib.util
 import io
@@ -40,7 +41,7 @@ def main() -> None:
     t.TOKEN, t.OWNER = t.load_config()
     saved_notes = list(t.load_state().get("notes", []))
     with contextlib.redirect_stdout(io.StringIO()) as out:
-        t.cmd_poll(None)
+        t.cmd_poll(argparse.Namespace(exclude=None))
     printed = json.loads(out.getvalue() or "{}")
     state = t.load_state()
     state["notes"] = saved_notes + printed.get("notes", [])
