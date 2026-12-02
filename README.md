@@ -9,7 +9,7 @@ Seis agentes do OpenBot que cuidam de um perfil pessoal no LinkedIn: rascunham p
 | Engajamento Linkedin | Lista de 5 a 8 posts para você curtir e comentar, com comentário sugerido | `lista-engajamento` | dias úteis 09:00 |
 | Respostas Linkedin | Lê comentários nos seus posts, sugere respostas e digita as aprovadas | `responder-comentarios` | a cada 2 h, 9h às 21h |
 | Recrutadores Linkedin | Lista semanal de recrutadores e, se você ligar, convites diários sem nota (padrão 8/dia, 50/semana) | `pesquisa-recrutadores` | seg 10:00; convites diários 10:00 (opcional) |
-| Manda Curriculos | Busca vagas remotas das últimas 24h e se candidata via Easy Apply dentro das suas regras; o resto vai para você decidir | (instruções no AGENTS.md) | diária 08:00 (opcional) |
+| Manda Curriculos | Busca vagas remotas das últimas 24h e se candidata via Easy Apply dentro das suas regras; vagas em site da empresa vão para você decidir e, depois do seu "aplica", ele mesmo envia se o formulário só pedir dados que já tem | `candidaturas-no-linkedin` | diária 08:00 (opcional) |
 
 ## Estrutura
 
