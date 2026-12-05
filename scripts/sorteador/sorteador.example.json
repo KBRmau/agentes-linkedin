@@ -1,0 +1,7 @@
+[
+  {"nome": "Open to Work", "agentId": "<id do Manda-chuvas>", "routineId": "<id da rotina>", "inicio": "07:00", "fim": "07:50"},
+  {"nome": "Candidaturas", "agentId": "<id do Manda Curriculos>", "routineId": "<id da rotina>", "inicio": "08:00", "fim": "09:00"},
+  {"nome": "Engajamento", "agentId": "<id do Engajamento>", "routineId": "<id da rotina>", "inicio": "09:15", "fim": "10:00", "dias": "1-5"},
+  {"nome": "Convites a recrutadores", "agentId": "<id do Recrutadores>", "routineId": "<id da rotina>", "inicio": "10:15", "fim": "11:45"},
+  {"nome": "Comentários no feed", "agentId": "<id do Manda-chuvas>", "routineId": "<id da rotina>", "inicio": "12:30", "fim": "14:30"}
+]

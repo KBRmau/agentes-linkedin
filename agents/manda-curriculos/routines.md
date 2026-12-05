@@ -8,7 +8,7 @@ Antes da primeira execução, crie no workspace do agente:
 
 ## Candidaturas diárias LinkedIn
 
-Agenda: diária, 08:00.
+Agenda: diária. Horário sorteado toda noite entre 08:00 e 09:00 pelo sorteador do Manda-chuvas (crie com cron `25 8 * * *`).
 
 ```text
 Rotina diária de candidaturas de {{NOME}}. Siga à risca as regras do seu AGENTS.md (cargos-alvo, regras que não mudam, texto livre, registro, relatório, aprovações).

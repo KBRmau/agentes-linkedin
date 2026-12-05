@@ -9,3 +9,4 @@ post*.txt
 .secrets/
 .env
 __pycache__/
+scripts/sorteador/sorteador.json

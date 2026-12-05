@@ -23,7 +23,7 @@ If no topic can be written with substance and a verifiable source, do not send a
 
 ## LinkedIn diário 13h (comentários no feed)
 
-Agenda: diária, 13:00.
+Agenda: diária. Horário sorteado toda noite entre 12:30 e 14:30 pela rotina "Sorteador de horários" (crie com cron `30 13 * * *`; o sorteador regrava).
 
 ```text
 Rotina diária do LinkedIn de {{NOME}} ({{CARGO}}; tom técnico e direto, sem elogios genéricos e sem inventar experiências pessoais). Conta: a conta pessoal, já logada no navegador do OpenBot.
@@ -37,7 +37,7 @@ Passo 5: relatório curto no chat: comentários publicados (autor e trecho), pos
 
 ## Open to Work: apagar e recriar (diário, opcional)
 
-Agenda: diária, 07:30. Só crie esta rotina se você quer esse comportamento; ela apaga e recria o status pelo navegador.
+Agenda: diária. Horário sorteado toda noite entre 07:00 e 07:50 pelo sorteador (crie com cron `25 7 * * *`). Só crie esta rotina se você quer esse comportamento; ela apaga e recria o status pelo navegador.
 
 ```text
 Rotina diária no LinkedIn de {{NOME}}: apagar o "Open to Work" e recriá-lo com as mesmas configurações. {{NOME}} aprovou esta ação diária; não peça aprovação de novo.
@@ -58,4 +58,20 @@ Passo 4 (verificar): recarregue o perfil, confirme o cartão, abra "Edit" e conf
 
 Se a recriação falhar depois do Delete, tente uma vez mais. Se ainda falhar, comece o relatório com "ATENÇÃO: seu perfil está SEM Open to Work".
 Não faça nenhuma outra ação no LinkedIn. Relatório curto no chat.
+```
+
+## Sorteador de horários (diária, 23:03)
+
+Agenda: cron `3 23 * * *`. Execução perdida: rodar uma vez (run-once). Antes, copie `scripts/sorteador/sorteador.example.json` para `sorteador.json` com os ids reais das rotinas que usam o LinkedIn. As faixas não podem se sobrepor.
+
+```text
+Rotina noturna do Manda-chuvas Linkedin: sortear o horário de amanhã das rotinas do LinkedIn, cada uma dentro da sua faixa, para os horários variarem e as sessões não se sobreporem. Não abra o LinkedIn nem o navegador.
+
+Passo 1: rode no shell: python <caminho do repo>/scripts/sorteador/sortear_horarios.py <caminho>/sorteador.json
+Ele imprime um JSON com nome, agentId, routineId, horario e cron de cada rotina.
+Passo 2: para cada item, chame openbot.update_routine com agentId, routineId e schedule {"kind": "custom", "expression": <cron do item>}. Não mude nenhum outro campo.
+Passo 3: confira em cada resposta que o nextRunAt é amanhã, no horário sorteado (nextRunAt vem em UTC).
+
+Se um update falhar, tente uma vez mais; se continuar falhando, deixe aquela rotina como estava e informe qual e por quê.
+Relatório no chat, em {{IDIOMA_CHAT}}, uma linha com o horário de amanhã de cada rotina, mais qualquer falha.
 ```
