@@ -21,6 +21,7 @@ canal.md                           instruções do canal "LinkedIn" com os 6 age
 shared/linkedin-recrutadores/      config e estado dos convites a recrutadores
 config/perfil.example.json         seus dados (nome, stack, fuso, caminhos)
 scripts/render.py                  preenche os {{PLACEHOLDERS}} e gera build/
+scripts/sorteador/                 sorteia todo dia o horário das rotinas que usam o LinkedIn, em faixas separadas
 scripts/telegram/li_poll.py        leitor de aprovações do Telegram só para itens do LinkedIn (opcional)
 ```
 

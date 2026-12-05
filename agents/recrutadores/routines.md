@@ -4,7 +4,7 @@ Fuso: {{FUSO}}. Execução perdida: pular.
 
 ## Recrutadores da semana (lista para você convidar)
 
-Agenda: cron `0 10 * * 1` (segunda, 10:00).
+Agenda: cron `25 11 * * 1` (segunda, 11:25, fora das faixas sorteadas).
 
 ```text
 Use the pesquisa-recrutadores skill to build this week's recruiter list and ask me who accepted last week's invitations.
@@ -12,7 +12,7 @@ Use the pesquisa-recrutadores skill to build this week's recruiter list and ask 
 
 ## Convites diários para recrutadores (opcional, envia sozinho)
 
-Agenda: diária, 10:00. Só crie depois de aprovar o envio automático; convites automatizados podem levar a restrição da conta.
+Agenda: diária. Horário sorteado toda noite entre 10:15 e 11:45 pelo sorteador do Manda-chuvas (crie com cron `50 10 * * *`). Só crie depois de aprovar o envio automático; convites automatizados podem levar a restrição da conta.
 
 ```text
 Rotina diária no LinkedIn de {{NOME}}: enviar pedidos de conexão SEM NOTA para recrutadores da busca salva. Limite: {{CONVITES_POR_DIA}} por dia e {{CONVITES_POR_SEMANA}} por semana. {{NOME}} aprovou esta ação diária no chat; não peça aprovação.
